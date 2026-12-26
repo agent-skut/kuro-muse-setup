@@ -95,3 +95,8 @@
 - design-dna：参考デザインから色トークン等を実測抽出。
 - vid-assembly：一行指示からナレーション付き短編動画を組み立てる。
 - Blender系、RTK（https://github.com/rtk-ai/rtk）：Unraid VM構築後に検討。
+
+## 実際の運用例
+
+- ブログ「四季log.dat」: https://sikilog.blogspot.com/2026/12/muse.html
+- ブログ「四季log.dat」: https://sikilog.blogspot.com/2026/12/muse_01031307480.html
