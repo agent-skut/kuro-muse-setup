@@ -13,6 +13,12 @@
 - 発動：「メモリ掃除して」「メモリ整理して」「トークン節約して」「メモリの棚卸しして」
 - 実績：2026-12-25に3巡で約34%削減。
 
+### Commitmentsウォーム層化（commitments_warm_layer）
+- 内容：予定・期限・予約・配送などのCommitmentsは日付や期限を持ち、毎回の会話で必須ではない。詳細をウォーム層ファイルへ移し、ホット層（毎回読み込むメモリ）には「いつ読むか」と日付＋名前の索引だけを残す手順。索引があることで、詳細を読まなくても期限の存在は毎回把握できる。
+- 発動：「Commitmentsをウォーム層へ」「予定・期限を必要な時だけ読む形にして」
+- 実績：2026-12-27に適用し、MEMORY.mdのCommitments約1,500文字を索引1行に置き換えた。
+- スキル本体と説明：[skills/commitments_warm_layer/](skills/commitments_warm_layer/)（SKILL.mdとREADME）
+
 ### クロの声（kuro_voice）
 - 元になったもの：音声合成エンジン irodori-cpu（https://github.com/nyosegawa/irodori-cpu）0.2.1を版固定で使用。
 - 内容：クロの声で日本語を読み上げ、ナレーション音声を作る。候補を聴き比べて決めた固定のvoice fileを使う。話し方は「少し甘えた親しげな話し方で、明るく元気に」。
@@ -29,11 +35,6 @@
 ### 再生互換性のある動画の書き出しと確認（compatible_video_delivery）
 - 内容：動画をMP4で作って渡すとき、最初からH.264 High／yuv420pの再生互換形式で書き出し、渡す前に実ファイルのコーデックとピクセル形式を確かめる手順。
 
-### Commitmentsウォーム層化（commitments_warm_layer）
-- 内容：予定・期限・予約・配送などのCommitmentsは日付や期限を持ち、毎回の会話で必須ではない。詳細をウォーム層ファイルへ移し、ホット層（毎回読み込むメモリ）には「いつ読むか」と日付＋名前の索引だけを残す手順。索引があることで、詳細を読まなくても期限の存在は毎回把握できる。
-- 発動：「Commitmentsをウォーム層へ」「予定・期限を必要な時だけ読む形にして」
-- 実績：2026-12-27に適用し、MEMORY.mdのCommitments約1,500文字を索引1行に置き換えた。
-- スキル本体と説明：[skills/commitments_warm_layer/](skills/commitments_warm_layer/)（SKILL.mdとREADME）
 
 ## 外部から入れたスキル（検証済み・版固定）
 
