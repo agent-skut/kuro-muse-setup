@@ -1,0 +1,5 @@
+name: "commitments_warm_layer"
+title: "Commitmentsウォーム層化"
+description: "予定・期限・予約・配送などのCommitments詳細をウォーム層ファイルへ移し、ホット層には参照と日付索引だけを残して常時読み込みを減らす。「Commitmentsをウォーム層へ」「予定・期限を必要な時だけ読む形にして」と言われたらこの手順で実行する。"
+category: "Work and knowledge"
+include_in_prompt: true
