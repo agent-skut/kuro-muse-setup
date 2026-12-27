@@ -1,0 +1,5 @@
+name: "serial_episode_drafting"
+title: "連載エピソードの下書き"
+description: "連載日記や物語の次の話（第○話）の下書きと挿絵を作るときに使う。前話の終わりから今回までの期間を日付ごとにログで確認し、進捗の少ない日も含めて抜けや話数のずれがないか確かめてから書き、挿絵が世界の現状と人物の元設定に合うか投稿前に確かめ、投稿後の表示も確かめる。記録運用はgestaloka_record_operationsが前提。"
+category: "Writing"
+include_in_prompt: true

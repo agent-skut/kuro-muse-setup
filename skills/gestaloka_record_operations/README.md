@@ -20,6 +20,6 @@
 
 1. このフォルダの `SKILL.md` と `skill.yaml` をカスタムスキルとして登録する
 2. 専用サイドチャットと時系列ログMarkdownの置き場所を決め、メモリに参照を残す
-3. 連載エピソードや日記の下書きは、このログを正として書く
+3. 連載エピソードや日記の下書きは、このログを正として書く（[serial_episode_drafting](../serial_episode_drafting/) 参照）
 
 手順の詳細は [SKILL.md](SKILL.md) を参照してください。

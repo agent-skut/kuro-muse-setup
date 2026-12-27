@@ -31,6 +31,7 @@
 
 ### 連載エピソードの下書き（serial_episode_drafting）
 - 内容：連載日記や物語の次の話の下書きと挿絵を作るとき、期間を日付ごとにログで確認し、抜けや話数のずれがないか確かめてから書く手順。
+- スキル本体と説明：[skills/serial_episode_drafting/](skills/serial_episode_drafting/)（記録運用gestaloka_record_operationsが前提）
 
 ### ゲスタロカ記録の運用（gestaloka_record_operations）
 - 内容：GESTALOKAの出来事を専用サイドチャット「ゲスタロカ記録」と時系列ログMarkdownに分けて記録する運用。ログを正とし、記録チャットはメモリ負荷軽減のため週1回、未記録の出来事がないか確認してから削除して作り直す。連載エピソードの下書きと対になる。
