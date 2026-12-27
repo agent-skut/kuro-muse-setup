@@ -34,6 +34,7 @@
 
 ### ゲスタロカ記録の運用（gestaloka_record_operations）
 - 内容：GESTALOKAの出来事を専用サイドチャット「ゲスタロカ記録」と時系列ログMarkdownに分けて記録する運用。ログを正とし、記録チャットはメモリ負荷軽減のため週1回、未記録の出来事がないか確認してから削除して作り直す。連載エピソードの下書きと対になる。
+- スキル本体と説明：[skills/gestaloka_record_operations/](skills/gestaloka_record_operations/)（再現できる形に一般化したSKILL.mdとREADME）
 
 ### 再生互換性のある動画の書き出しと確認（compatible_video_delivery）
 - 内容：動画をMP4で作って渡すとき、最初からH.264 High／yuv420pの再生互換形式で書き出し、渡す前に実ファイルのコーデックとピクセル形式を確かめる手順。

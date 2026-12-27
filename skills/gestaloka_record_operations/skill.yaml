@@ -1,0 +1,5 @@
+name: "gestaloka_record_operations"
+title: "記録運用（専用チャット＋時系列ログMarkdown）"
+description: "継続的な活動の出来事を専用サイドチャットと時系列ログMarkdownに分けて記録し、記録チャットを定期的に作り直す運用。連載エピソードや日記の下書きと対になる。"
+category: "Work and knowledge"
+include_in_prompt: true
