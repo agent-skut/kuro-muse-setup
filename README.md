@@ -17,6 +17,7 @@
 - 内容：予定・期限・予約・配送などのCommitmentsは日付や期限を持ち、毎回の会話で必須ではない。詳細をウォーム層ファイルへ移し、ホット層（毎回読み込むメモリ）には「いつ読むか」と日付＋名前の索引だけを残す手順。索引があることで、詳細を読まなくても期限の存在は毎回把握できる。
 - 発動：「Commitmentsをウォーム層へ」「予定・期限を必要な時だけ読む形にして」
 - 実績：2026-12-27に適用し、MEMORY.mdのCommitments約1,500文字を索引1行に置き換えた。
+- 前提アセット：memory_token_cleanup（メモリ・トークンダイエット）の導入が前提。その応用としてCommitmentsだけを切り分ける。
 - スキル本体と説明：[skills/commitments_warm_layer/](skills/commitments_warm_layer/)（SKILL.mdとREADME）
 
 ### Alignment Synthesis圧縮（alignment_synthesis_compaction）
