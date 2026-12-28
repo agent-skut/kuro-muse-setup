@@ -19,6 +19,12 @@
 - 実績：2026-12-27に適用し、MEMORY.mdのCommitments約1,500文字を索引1行に置き換えた。
 - スキル本体と説明：[skills/commitments_warm_layer/](skills/commitments_warm_layer/)（SKILL.mdとREADME）
 
+### Alignment Synthesis圧縮（alignment_synthesis_compaction）
+- 内容：肥大化したALIGNMENT_SYNTHESIS.md（利用者理解の自動生成まとめ）をバックアップした上で結論中心の圧縮版に置き換え、冒頭とメモリに「結論中心に短く保ち、肥大化させないこと」という生成への指示を残す手順。
+- 発動：「Alignment Synthesisを圧縮して」「理解まとめを短くして」
+- 実績：2026-12-27に10,286文字 → 2,192文字に圧縮。翌2026-12-28朝の自動生成後も2,626文字で、結論中心の箇条書き形式が保たれていることを確認した。
+- スキル本体と説明：[skills/alignment_synthesis_compaction/](skills/alignment_synthesis_compaction/)（SKILL.mdとREADME）
+
 ### クロの声（kuro_voice）
 - 元になったもの：音声合成エンジン irodori-cpu（https://github.com/nyosegawa/irodori-cpu）0.2.1を版固定で使用。
 - 内容：クロの声で日本語を読み上げ、ナレーション音声を作る。候補を聴き比べて決めた固定のvoice fileを使う。話し方は「少し甘えた親しげな話し方で、明るく元気に」。

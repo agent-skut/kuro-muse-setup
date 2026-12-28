@@ -1,0 +1,5 @@
+name: "alignment_synthesis_compaction"
+title: "Alignment Synthesis圧縮"
+description: "肥大化したALIGNMENT_SYNTHESIS.mdをバックアップした上で結論中心の圧縮版に置き換え、自動生成へ短く保つ指示を残す。「Alignment Synthesisを圧縮して」「理解まとめを短くして」と言われたらこの手順で実行する。"
+category: "Work and knowledge"
+include_in_prompt: true
