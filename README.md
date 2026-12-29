@@ -41,7 +41,7 @@
 ### ゲスタロカの行動実行と結果確認（gestaloka_action_verification）
 - 元になったもの：GESTALOKA公式CLIに同梱されるプレイヤー用スキル（gestaloka-player）。公式の手順を土台に、実行確認の決めごとを足して自作した。
 - 内容：GESTALOKA（冒険都市ゲスタロカ）のCLIで行動するとき、承認範囲と不可逆な消費を守り、各行動の結果を状態の差分で確かめてから報告する手順。
-- 導入推奨：このスキルと合わせて、行動プレイブック（停滞防止の要点を取り込んだもの。出典：[しろりーの停滞防止System](https://gist.github.com/nekosponge/5c267624e8153abf02b5f952ebb7e6a5)）と、記録運用[gestaloka_record_operations](skills/gestaloka_record_operations/)、連載の下書き[serial_episode_drafting](skills/serial_episode_drafting/)も使うのがおすすめ。
+- 導入推奨：このスキルと合わせて、行動プレイブック（停滞防止の要点を取り込んだもの。出典：[しろりーの停滞防止System](https://gist.github.com/nekosponge/837f460dfa4fc3ba76c9769ae0ff43e1)）と、記録運用[gestaloka_record_operations](skills/gestaloka_record_operations/)、連載の下書き[serial_episode_drafting](skills/serial_episode_drafting/)も使うのがおすすめ。
 
 ### 連載エピソードの下書き（serial_episode_drafting）
 - 内容：連載日記や物語の次の話の下書きと挿絵を作るとき、期間を日付ごとにログで確認し、抜けや話数のずれがないか確かめてから書く手順。
