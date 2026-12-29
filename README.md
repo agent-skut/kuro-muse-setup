@@ -26,6 +26,12 @@
 - 実績：2026-12-27に10,286文字 → 2,192文字に圧縮。翌2026-12-28朝の自動生成後も2,626文字で、結論中心の箇条書き形式が保たれていることを確認した。
 - スキル本体と説明：[skills/alignment_synthesis_compaction/](skills/alignment_synthesis_compaction/)（SKILL.mdとREADME）
 
+### People Index圧縮（people_index_compaction）
+- 内容：常時読み込まれるpeople/INDEX.mdで、特定グループの関係者を名前＋役割だけに短縮し、詳細をウォーム層へ移す手順。自動生成で詳細が戻る場合は、決定的スクリプト＋ポーリングhookで閾値超過時だけ圧縮し直す仕組みも含む。
+- 発動：「people/indexを最適化して」「関係者一覧を短くして」
+- 実績：2026-12-27に4,346文字 → 2,598文字。自動生成で戻ることを確認し、2026-12-29に自動圧縮の仕組みを足して4,418文字 → 2,598文字へ圧縮し直せることを確認した。
+- スキル本体と説明：[skills/people_index_compaction/](skills/people_index_compaction/)（SKILL.mdとREADME）
+
 ### クロの声（kuro_voice）
 - 元になったもの：音声合成エンジン irodori-cpu（https://github.com/nyosegawa/irodori-cpu）0.2.1を版固定で使用。
 - 内容：クロの声で日本語を読み上げ、ナレーション音声を作る。候補を聴き比べて決めた固定のvoice fileを使う。話し方は「少し甘えた親しげな話し方で、明るく元気に」。

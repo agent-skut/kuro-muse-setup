@@ -1,0 +1,5 @@
+name: "people_index_compaction"
+title: "People Index圧縮"
+description: "常時読み込まれるpeople/INDEX.mdで、特定の世界・作品の関係者を名前と役割だけに短縮し、詳細をウォーム層へ移す。「people/indexを最適化して」「関係者一覧を短くして」と言われたらこの手順で実行する。"
+category: "Work and knowledge"
+include_in_prompt: true
