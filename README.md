@@ -33,7 +33,7 @@
 - スキル本体と説明：[skills/people_index_compaction/](skills/people_index_compaction/)（SKILL.mdとREADME）
 
 ### クロの声（kuro_voice）
-- 元になったもの：音声合成エンジン irodori-cpu（https://github.com/nyosegawa/irodori-cpu）0.2.1を版固定で使用。
+- 元になったもの：音声合成エンジン irodori-cpu（https://github.com/nyosegawa/irodori-cpu ）0.2.1を版固定で使用。
 - 内容：クロの声で日本語を読み上げ、ナレーション音声を作る。候補を聴き比べて決めた固定のvoice fileを使う。話し方は「少し甘えた親しげな話し方で、明るく元気に」。
 - 発動：「クロの声で読んで」「クロの声でナレーションして」
 - 関連：https://github.com/nyosegawa/muse-talk を使ったスペース「クロと話す」でも同じ声を使い、文ごとに表情が変わりながら話す。
@@ -97,7 +97,7 @@
   6. ゲスタロカ全域マップのデータ（場所・接続・座標）をスペース内に取り込み、canvasで描画＋経路検索を実装する。
 
 ### 健康診断（Muse自身の自己診断）
-- 元になったもの：てるみさんのX投稿 https://x.com/terumi117/status/2131653660769939517 を参考にした。静的検査（秘密情報・危険な指示・リンク切れ）は rinke-zk/muse-doctor（https://github.com/rinke-zk/muse-doctor、MIT ）を版固定で取り入れた。
+- 元になったもの：てるみさんのX投稿 https://x.com/terumi117/status/2131653660769939517 を参考にした。静的検査（秘密情報・危険な指示・リンク切れ）は rinke-zk/muse-doctor（https://github.com/rinke-zk/muse-doctor) (MIT）を版固定で取り入れた。
 - 内容：メモリ状態・容量・定期タスクなどを実データで表示し、A・B・Cで判定する。削除は本人が選ぶ手動のみ・確認付き・自動削除なし。消せないものは🔒表示、性格・基本ルールは閲覧のみ。
 - 再現手順：
   1. 計測対象を決める（メモリファイルの文字数、容量は消せる分のみで判定、定期タスク一覧、スペース・スキル・連携状態）。
@@ -106,7 +106,7 @@
 
 ### クロと話す（声と表情で会話）
 - 内容：クロの表情10種（通常・うれしい・笑う・照れる・驚く・悲しい・怒る・考える・困る・眠い）とクロの声で、文ごとに表情と声が変わりながら返事する。スマホではマイクで音声入力もできる。
-- 元になったもの：muse-talk（https://github.com/nyosegawa/muse-talk、Apache-2.0 ）。日本語の声はirodori-cpu、遅れた文は予備声、音声入力は端末側の認識モデルを使う。
+- 元になったもの：muse-talk（https://github.com/nyosegawa/muse-talk) (Apache-2.0）日本語の声はirodori-cpu、遅れた文は予備声、音声入力は端末側の認識モデルを使う。
 - 再現手順：
   1. muse-talkをクローンし、キャラクター設定（性格・話し方・感情ごとの話し方）を書く。
   2. 三面図を元に基準顔を生成して承認を得てから、残りの表情を生成して切り抜く。
@@ -125,7 +125,7 @@
 - reference-video-first：参考動画を見てフレームを抜いてから動画を作る。
 - design-dna：参考デザインから色トークン等を実測抽出。
 - vid-assembly：一行指示からナレーション付き短編動画を組み立てる。
-- Blender系、RTK（https://github.com/rtk-ai/rtk）：Unraid VM構築後に検討。
+- Blender系、RTK（https://github.com/rtk-ai/rtk ）：Unraid VM構築後に検討。
 
 ## 実際の運用例
 
