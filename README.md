@@ -97,7 +97,7 @@
   6. ゲスタロカ全域マップのデータ（場所・接続・座標）をスペース内に取り込み、canvasで描画＋経路検索を実装する。
 
 ### 健康診断（Muse自身の自己診断）
-- 元になったもの：てるみさんのX投稿 https://x.com/terumi117/status/2131653660769939517 を参考にした。静的検査（秘密情報・危険な指示・リンク切れ）は rinke-zk/muse-doctor（https://github.com/rinke-zk/muse-doctor、MIT）を版固定で取り入れた。
+- 元になったもの：てるみさんのX投稿 https://x.com/terumi117/status/2131653660769939517 を参考にした。静的検査（秘密情報・危険な指示・リンク切れ）は rinke-zk/muse-doctor（https://github.com/rinke-zk/muse-doctor、MIT ）を版固定で取り入れた。
 - 内容：メモリ状態・容量・定期タスクなどを実データで表示し、A・B・Cで判定する。削除は本人が選ぶ手動のみ・確認付き・自動削除なし。消せないものは🔒表示、性格・基本ルールは閲覧のみ。
 - 再現手順：
   1. 計測対象を決める（メモリファイルの文字数、容量は消せる分のみで判定、定期タスク一覧、スペース・スキル・連携状態）。
@@ -106,7 +106,7 @@
 
 ### クロと話す（声と表情で会話）
 - 内容：クロの表情10種（通常・うれしい・笑う・照れる・驚く・悲しい・怒る・考える・困る・眠い）とクロの声で、文ごとに表情と声が変わりながら返事する。スマホではマイクで音声入力もできる。
-- 元になったもの：muse-talk（https://github.com/nyosegawa/muse-talk、Apache-2.0）。日本語の声はirodori-cpu、遅れた文は予備声、音声入力は端末側の認識モデルを使う。
+- 元になったもの：muse-talk（https://github.com/nyosegawa/muse-talk、Apache-2.0 ）。日本語の声はirodori-cpu、遅れた文は予備声、音声入力は端末側の認識モデルを使う。
 - 再現手順：
   1. muse-talkをクローンし、キャラクター設定（性格・話し方・感情ごとの話し方）を書く。
   2. 三面図を元に基準顔を生成して承認を得てから、残りの表情を生成して切り抜く。
@@ -115,9 +115,9 @@
 
 ## 検討して見送ったもの
 
-- Astryx（https://github.com/meta/astryx）：Meta公式デザインシステム。Betaで破壊的変更の恐れがあり、見た目が無難なUIに寄りやすいため見送り。
-- muse-agent-operations-kit（https://github.com/Chisiki1/muse-agent-operations-kit）：運用キット。既存の仕組みと重なるため、考え方だけ拾って導入は見送り。
-- mem0（https://github.com/mem0ai/mem0）：メモリ基盤。既存メモリと二重管理になり、訂正・忘却の方針と合わないため見送り。
+- Astryx（ https://github.com/meta/astryx ）：Meta公式デザインシステム。Betaで破壊的変更の恐れがあり、見た目が無難なUIに寄りやすいため見送り。
+- muse-agent-operations-kit（ https://github.com/Chisiki1/muse-agent-operations-kit ）：運用キット。既存の仕組みと重なるため、考え方だけ拾って導入は見送り。
+- mem0（ https://github.com/mem0ai/mem0 ）：メモリ基盤。既存メモリと二重管理になり、訂正・忘却の方針と合わないため見送り。
 
 ## 候補として保留中
 
