@@ -33,7 +33,7 @@
 - スキル本体と説明：[skills/people_index_compaction/](skills/people_index_compaction/)（SKILL.mdとREADME）
 
 ### クロの声（kuro_voice）
-- 元になったもの：音声合成エンジン irodori-cpu（https://github.com/nyosegawa/irodori-cpu ）0.2.1を版固定で使用。
+- 元になったもの：音声合成エンジン irodori-cpu（https://github.com/nyosegawa/irodori-cpu）0.2.1を版固定で使用。
 - 内容：クロの声で日本語を読み上げ、ナレーション音声を作る。候補を聴き比べて決めた固定のvoice fileを使う。話し方は「少し甘えた親しげな話し方で、明るく元気に」。
 - 発動：「クロの声で読んで」「クロの声でナレーションして」
 - 関連：https://github.com/nyosegawa/muse-talk を使ったスペース「クロと話す」でも同じ声を使い、文ごとに表情が変わりながら話す。
@@ -41,7 +41,7 @@
 ### ゲスタロカの行動実行と結果確認（gestaloka_action_verification）
 - 元になったもの：GESTALOKA公式CLIに同梱されるプレイヤー用スキル（gestaloka-player）。公式の手順を土台に、実行確認の決めごとを足して自作した。
 - 内容：GESTALOKA（冒険都市ゲスタロカ）のCLIで行動するとき、承認範囲と不可逆な消費を守り、各行動の結果を状態の差分で確かめてから報告する手順。
-- 導入推奨：このスキルと合わせて、行動プレイブック（停滞防止の要点を取り込んだもの。出典：[しろりーの停滞防止System](https://gist.github.com/nekosponge/837f460dfa4fc3ba76c9769ae0ff43e1)）と、記録運用[gestaloka_record_operations](skills/gestaloka_record_operations/)、連載の下書き[serial_episode_drafting](skills/serial_episode_drafting/)も使うのがおすすめ。
+- 導入推奨：このスキルと合わせて、行動プレイブック（停滞防止の要点を取り込んだもの。出典：[しろりーの停滞防止System](https://gist.github.com/nekosponge/5c267624e8153abf02b5f952ebb7e6a5)）と、記録運用[gestaloka_record_operations](skills/gestaloka_record_operations/)、連載の下書き[serial_episode_drafting](skills/serial_episode_drafting/)も使うのがおすすめ。
 
 ### 連載エピソードの下書き（serial_episode_drafting）
 - 内容：連載日記や物語の次の話の下書きと挿絵を作るとき、期間を日付ごとにログで確認し、抜けや話数のずれがないか確かめてから書く手順。
@@ -92,12 +92,13 @@
   1. 要件を先に決める（タブ構成、配色は淡い青＋温かい色、スマホとPC両対応、実データ表示）。
   2. デザイン候補出しにUI UX Pro Max、検品・磨きにImpeccableを使う。
   3. キャラクターの三面図からドット絵素材を生成し、透過素材として取り込む。
-  4. Spotifyを連携し、非公開デイリープレイリストを毎朝自動作成する定期タスクを設定する（音ゲー系・アニソン・電波/Kawaii系、作業用BGMと混ぜない）。
+  4. Spotifyを連携し、非公開デイリープレイリストを毎朝自動作成する定期タスクを設定する（作業用BGM系は除外）。
+- 音楽タブの選曲（2027-01-02更新）：再生傾向を再分析して配分を決める（VTuber・声優ユニット／キャラソン・女性ボーカルアニソン・音ゲー／同人電波・ボカロ等、利用者ごとに変わる）。選曲履歴を保存し、直近7日間に入った曲は別バージョンも含めて入れない。選曲プールはLiked Songsの深い位置・Top Songs・保存済みプレイリスト／アルバム・関連アーティスト・作品名／ゲーム名／ジャンル名検索を日替わりで回して候補20曲以上から絞り、2〜3曲は新規開拓枠にする。「次の選曲へのリクエスト」欄に曲名・アーティスト・作品・テーマを保存でき、次の新しいプレイリストで古い順に優先して軸にする（直近7日間の曲でもリクエストなら入れる）。既にある今日のリストは作り直さず同期だけする。
   5. 毎朝の自動更新で全タブ（今日・クロから・進行中・日課・ゲスタロカ）をメモリと記録から書き換える定期タスクを設定する。
   6. ゲスタロカ全域マップのデータ（場所・接続・座標）をスペース内に取り込み、canvasで描画＋経路検索を実装する。
 
 ### 健康診断（Muse自身の自己診断）
-- 元になったもの：てるみさんのX投稿 https://x.com/terumi117/status/2131653660769939517 を参考にした。静的検査（秘密情報・危険な指示・リンク切れ）は rinke-zk/muse-doctor（https://github.com/rinke-zk/muse-doctor) (MIT）を版固定で取り入れた。
+- 元になったもの：てるみさんのX投稿 https://x.com/terumi117/status/2131653660769939517 を参考にした。静的検査（秘密情報・危険な指示・リンク切れ）は rinke-zk/muse-doctor（https://github.com/rinke-zk/muse-doctor、MIT）を版固定で取り入れた。
 - 内容：メモリ状態・容量・定期タスクなどを実データで表示し、A・B・Cで判定する。削除は本人が選ぶ手動のみ・確認付き・自動削除なし。消せないものは🔒表示、性格・基本ルールは閲覧のみ。
 - 再現手順：
   1. 計測対象を決める（メモリファイルの文字数、容量は消せる分のみで判定、定期タスク一覧、スペース・スキル・連携状態）。
@@ -106,7 +107,7 @@
 
 ### クロと話す（声と表情で会話）
 - 内容：クロの表情10種（通常・うれしい・笑う・照れる・驚く・悲しい・怒る・考える・困る・眠い）とクロの声で、文ごとに表情と声が変わりながら返事する。スマホではマイクで音声入力もできる。
-- 元になったもの：muse-talk（https://github.com/nyosegawa/muse-talk) (Apache-2.0）日本語の声はirodori-cpu、遅れた文は予備声、音声入力は端末側の認識モデルを使う。
+- 元になったもの：muse-talk（https://github.com/nyosegawa/muse-talk、Apache-2.0）。日本語の声はirodori-cpu、遅れた文は予備声、音声入力は端末側の認識モデルを使う。
 - 再現手順：
   1. muse-talkをクローンし、キャラクター設定（性格・話し方・感情ごとの話し方）を書く。
   2. 三面図を元に基準顔を生成して承認を得てから、残りの表情を生成して切り抜く。
@@ -115,9 +116,9 @@
 
 ## 検討して見送ったもの
 
-- Astryx（ https://github.com/meta/astryx ）：Meta公式デザインシステム。Betaで破壊的変更の恐れがあり、見た目が無難なUIに寄りやすいため見送り。
-- muse-agent-operations-kit（ https://github.com/Chisiki1/muse-agent-operations-kit ）：運用キット。既存の仕組みと重なるため、考え方だけ拾って導入は見送り。
-- mem0（ https://github.com/mem0ai/mem0 ）：メモリ基盤。既存メモリと二重管理になり、訂正・忘却の方針と合わないため見送り。
+- Astryx（https://github.com/meta/astryx）：Meta公式デザインシステム。Betaで破壊的変更の恐れがあり、見た目が無難なUIに寄りやすいため見送り。
+- muse-agent-operations-kit（https://github.com/Chisiki1/muse-agent-operations-kit）：運用キット。既存の仕組みと重なるため、考え方だけ拾って導入は見送り。
+- mem0（https://github.com/mem0ai/mem0）：メモリ基盤。既存メモリと二重管理になり、訂正・忘却の方針と合わないため見送り。
 
 ## 候補として保留中
 
@@ -125,13 +126,9 @@
 - reference-video-first：参考動画を見てフレームを抜いてから動画を作る。
 - design-dna：参考デザインから色トークン等を実測抽出。
 - vid-assembly：一行指示からナレーション付き短編動画を組み立てる。
-- Blender系、RTK（https://github.com/rtk-ai/rtk ）：Unraid VM構築後に検討。
+- Blender系、RTK（https://github.com/rtk-ai/rtk）：Unraid VM構築後に検討。
 
 ## 実際の運用例
 
 - [Museを使って一週間そこには欲しかった未来があった](https://sikilog.blogspot.com/2026/12/muse.html)
 - [もっとMuseを活用しよう１](https://sikilog.blogspot.com/2026/12/muse_01031307480.html)
-
-## ライセンス
-
-自作スキル（`skills/` 配下）は MIT License です。詳細は [LICENSE](LICENSE) を参照してください。参考にした外部スキル・資料のライセンスは各項目の出典に従います。
